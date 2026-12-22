@@ -82,17 +82,43 @@ ATTENTION : Semaine du 22 mars et finale le vendredi le 26 mars.
 
 ## Déroulement
 
-- S1, 25 janvier : formation des équipes, formation des comités, début du cahier de bord, présentation de l'évaluation formative du **pitch** mercredi le 27 janvier 
-- S2, 1 février : travail en présence, présentation (sous approbation du pitch) de l'évaluation formative de **conception** jeudi le 4 février
-- S3, 8 février : travail en présence, achats (sous approbation de la conception)
-- S4, 15 février : travail en présence, remise de l'évaluation sommative **bande-annonce + documentation partie 1** jeudi le 28 janvier
-- S5, 22 février : travail en présence, présentation de l'évaluation sommative **alpha** (tests internes) jeudi le 25 février
-- S6, 1 mars : rattrapage
-- S7, 8 mars : travail en présence, présentation de l'évaluation sommative **bêta** (tests externes) jeudi le 11 mars 
-- S8, 15 mars : travail en présence, ajustements
-- S9, 22 mars : **exposition** toute la semaine et remise de l'évaluation sommative **documentation partie 2** le vendredi le 26 mars.
-- S10 : repos
-- 5 avril au 21 mai : stages
+- S1, 25 janvier : 
+    - formation des équipes
+    - formation des comités    
+    - début du cahier de bord
+    - présentation de l'évaluation formative du **pitch** mercredi le 27 janvier 
+- S2, 1 février : 
+    - remplissage du cahier de bord
+    - travail en présence
+    - présentation (sous approbation du pitch) de l'évaluation formative de **conception** jeudi le 4 février
+- S3, 8 février : 
+    - remplissage du cahier de bord
+    - travail en présence
+    - achats (sous approbation de la conception)
+- S4, 15 février : 
+    - remplissage du cahier de bord
+    - travail en présence
+    - remise de l'évaluation sommative **bande-annonce + documentation partie 1** jeudi le 28 janvier
+- S5, 22 février : 
+    - remplissage du cahier de bord
+    - travail en présence
+    - présentation de l'évaluation sommative **alpha** (tests internes) jeudi le 25 février
+- S6, 1 mars : 
+    - rattrapage
+- S7, 8 mars : 
+    - remplissage du cahier de bord
+    - travail en présence, 
+    - présentation de l'évaluation sommative **bêta** (tests externes) jeudi le 11 mars 
+- S8, 15 mars : 
+    - remplissage du cahier de bord
+    - travail en présence, ajustements
+- S9, 22 mars :
+    - **exposition** toute la semaine 
+    - remise de l'évaluation sommative **documentation partie 2** le vendredi le 26 mars
+- (S10) : 
+    - repos
+- (5 avril au 21 mai) : 
+    - stages
 
 ## Évaluation des apprentissages
 
@@ -102,13 +128,6 @@ D'un autre côté, les évaluations sommatives sont utilisées pour évaluer les
 
 Dans le cas où des étudiants auraient formulé une demande en raison de besoins spécifiques pour bénéficier de temps supplémentaire lors des évaluations, l'enseignant essayera de respecter les recommandations émises pour favoriser le succès de l'étudiant. Cette mesure vise à garantir l'équité et l'accessibilité, permettant à tous les apprenants de démontrer leur compréhension de manière juste et équitable. Cependant c’est la responsabilité de l’étudiant de faire une demande au SAA (Service d’aide à l’apprentissage) au moins 7 jours avant l’évaluation sommative afin de disposer de leur temps supplémentaire accordé dans leurs locaux.
 
-### Règles d'identification des travaux
-
-À moins d’indication contraire, les remises de travaux doivent être nommées de la manière suivante :
-- Travail individuel : `nom-de-famille_prénom_identification-du-travail_cours`
-- Travail d'équipe : `nom-de-famille1_nom-de-famille2_identification-du-travail_cours`
-
-Les travaux non identifiés ne seront pas corrigés et les pénalités de retard s’appliqueront.
 
 ### Évaluations formatives
 
