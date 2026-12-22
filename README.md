@@ -76,76 +76,23 @@ Le matériel requis sera prêté. À noter que la procédure de prêt va différ
 
 ## Horaire
 
-[Calendrier et horaire Outlook des cours](https://shorturl.at/ywniL)
+[Calendrier et horaire Outlook des cours]()
+
+ATTENTION : Semaine du 22 mars et finale le vendredi le 26 mars.
 
 ## Déroulement
 
-### S1
-
-- Rappel sur la bourse de la fondation de soutien aux arts de Laval
-    - https://fondationsoutienartslaval.com/
-    - Bourses
-        - Niveau collégial : 1 500 $
-        - Niveau universitaire : 2 000 $
-    - Bourses d’excellence
-        - Niveau collégial : 2 500 $
-        - Niveau universitaire : 3 500 $
-- Formation des comités
-- Stabilisation des équipes
-- Présentation du déroulement du cours et validation des équipes 
-- Conception de l’univers et de l’ambiance du projet 
-- Planification du contenu multimédia à intégrer
-- Planification du budget, des tâches et de l’échéancier de réalisation 
-- Planification de la promotion du projet
-
-### S2
-
-- Planification technique et détermination des problèmes de production potentiels 
-- **Évaluation 1 : Planification (mardi)**
-
-### Semaine 3
-
-- Inscriptions quotidiennes au journal de bord
-- **Évaluation 2 : maquette 1 (présentation publique aux portes ouvertes du jeudi 5 février 2026)**
-
-### Semaine 4
-
-- Inscriptions quotidiennes au journal de bord
-- Finalisation des constructions (sans fini)
-- Classement des médias 
-- Programmation d’éléments et intégration des médias 
-- Installation et adaptation aux différentes plateformes 
-- Application de tests de contrôle de la qualité ; proposition de solutions aux problèmes rencontrés
-
-### Semaine 5
-
-- Inscriptions quotidiennes au journal de bord
-- Réalisation, création de contenus, programmation de l’interactivité et intégration des médias 
-- Proposition créative et esthétique 
-- Rigueur, esprit d’équipe et débrouillardise
-
-### Semaine 6
-
-- Inscriptions quotidiennes au journal de bord
-- **Évaluation 3 : bande-annonce vidéo - dossier de presse - maquette 2 (mardi)**
-    - **Présentation publique pendant le trou à l'horaire**
-- Installation et adaptation aux différentes plateformes du produit multimédia
-- Vérification de la qualité des médias, conception d’éléments médiatiques et optimisation en fonction de la diffusion
-
-### Semaine 6.5
-
-- Inscriptions quotidiennes au journal de bord
-
-### Semaine 7
-
-- Inscriptions quotidiennes au journal de bord
-- Application de tests de contrôle de la qualité ; proposition de solutions aux problèmes rencontrés
-- Rigueur, esprit d’équipe et débrouillardise
-
-### Semaine 8
-
-- Inscriptions quotidiennes au journal de bord
-- **Évaluation 4 : semaine de présentation (toute la semaine) - documentation vidéo finale - journal de bord (vendredi)**	
+- S1, 25 janvier : formation des équipes, formation des comités, début du cahier de bord, présentation de l'évaluation formative du **pitch** mercredi le 27 janvier 
+- S2, 1 février : travail en présence, présentation (sous approbation du pitch) de l'évaluation formative de **conception** jeudi le 4 février
+- S3, 8 février : travail en présence, achats (sous approbation de la conception)
+- S4, 15 février : travail en présence, remise de l'évaluation sommative **bande-annonce + documentation partie 1** jeudi le 28 janvier
+- S5, 22 février : travail en présence, présentation de l'évaluation sommative **alpha** (tests internes) jeudi le 25 février
+- S6, 1 mars : rattrapage
+- S7, 8 mars : travail en présence, présentation de l'évaluation sommative **bêta** (tests externes) jeudi le 11 mars 
+- S8, 15 mars : travail en présence, ajustements
+- S9, 22 mars : **exposition** toute la semaine et remise de l'évaluation sommative **documentation partie 2** le vendredi le 26 mars.
+- S10 : repos
+- 5 avril au 21 mai : stages
 
 ## Évaluation des apprentissages
 
