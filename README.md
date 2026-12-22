@@ -107,7 +107,9 @@ ATTENTION : Semaine du 22 mars et finale le vendredi le 26 mars.
     - rattrapage
 - S7, 8 mars : 
     - remplissage du cahier de bord
-    - travail en présence, 
+    - travail en présence
+    - remise du texte des cartels
+    - remise des vignettes
     - présentation de l'évaluation sommative **bêta** (tests externes) jeudi le 11 mars 
 - S8, 15 mars : 
     - remplissage du cahier de bord
@@ -131,122 +133,250 @@ Dans le cas où des étudiants auraient formulé une demande en raison de besoin
 
 ### Évaluations formatives
 
-Comme le cours est en mode intensif, les étudiants devront montrer l'avancement de leurs travaux chaque semaine. Ces démonstrations se feront lors du **scrum** ou lors de rencontres **individuelles**.
+- Pitch
+- Conception
+- Alpha
+    - Capacité d'assembler les éléments
+    - Utiliser des placeholders pour les sons et images manquants
+- Bêta
+    - Capacité à répondre aux commentaires
+    - Analyser le projet selon ses [qualités](https://t-o-f.info/aide/#/creation/interactivite/qualites/)
 
 ### Évaluations sommatives
 
-#### Évaluation 1 : planification
+#### Évaluation 1 : cahier de bord et participation aux scrums
 
 | Identification | Forme | Individuel ou en équipe | Date de l'évaluation ou de la remise | % |
 | --- | --- | --- | --- | --- |
-| EVAL-1 | Mise à jour du site Web | individuel | Mardi de la semaine 2 | 10% |
+| EVAL-1 | -- | -- | -- | 100% |
 
-##### Savoir essentiel et critères d'évaluation 
-- Dans la page de chaque membre de l’équipe sur le site Web.
-- Planification sur 9 semaines (8 semaines de cours et 1 semaine de rattrapage) présentant les tâches individuelles hebdomadaires prévues.
-- Au moins une tâche par semaine. Les tâches ne peuvent pas se répéter et doivent être suffisamment précises.
-- Les tâches doivent être cohérentes avec celles des autres membres de l’équipe et avec le concept du projet, et être mises à jour en continu.
-- Critères :
-  - Intention et concept clairs
-  - Description approfondie de la conception sonore et visuelle
-  - Planification détaillée du contenu multimédia à intégrer
-  - Planification technique rigoureuse
 
-#### Évaluation 2 : maquette 1
+##### Instructions et critères d'évaluation 
 
-| Identification | Forme | Individuel ou en équipe | Date de l'évaluation ou de la remise | % |
-| --- | --- | --- | --- | --- |
-| EVAL-2 | Présentation publique | Équipe | Portes ouvertes (jeudi de la semaine 3) | 20% |
+- Analyser les individus selon leurs aptitudes
+	- Importance de l'écoute des besoins (le projet est terminé lorsque déterminé par les promoteurs)
+	- Importance de la communication entre les coéquipiers
 
-##### Savoirs essentiels et critères d'évaluation 
-- Assemblage cohérent de l’ensemble des éléments développés individuellement par les membres de l’équipe.
+- Cahier de bord : https://arsenal.ccdmd.qc.ca/outils-daccompagnement-du-processus-dideation/archivage/
+- Découpage en au moins 3 tâches par semaine
+	- Équivalent à une journée de travail
 
-#### Évaluation 3.1 : bande-annonce
+````
+## S1
 
-| Identification | Forme | Individuel ou en équipe | Date de l'évaluation ou de la remise | % |
-| --- | --- | --- | --- | --- |
-| EVAL-3-1 | Vidéo en ligne | Équipe | Mardi de la semaine 6 | 10% |
+### Planification
 
-##### Savoirs essentiels et critères d'évaluation
-- Critères :
-    - Proposition artistique originale, cohérente et recherchée
-    - Qualité visuelle et sonore de la documentation.
+#### Nom étudiant
 
-#### Évaluation 3.2 : dossier de presse
+- Responsabilité ou tâche 1
+- Responsabilité ou tâche 2
+- Responsabilité ou tâche 3
 
-| Identification | Forme | Individuel ou en équipe | Date de l'évaluation ou de la remise | % |
-| --- | --- | --- | --- | --- |
-| EVAL-3-2 | Section de site Web | Équipe | Mardi de la semaine 6 | 10% |
+#### Résultats
 
-##### Savoirs essentiels et critères d'évaluation
-- Critères :
-    - Proposition artistique originale et recherchée
-    - Documentation claire et complète de la boucle interactive.
+#### Nom étudiant
 
-#### Évaluation 3.3 : maquette 2
+- Réalisation et preuves
+````
+
+
+#### Évaluation 2 : bande-annonce
 
 | Identification | Forme | Individuel ou en équipe | Date de l'évaluation ou de la remise | % |
 | --- | --- | --- | --- | --- |
-| EVAL-3-3 | Présentation publique | Équipe | Trou à l'horaire du mardi de la semaine 6 | 10% |
+| EVAL-1 | -- | -- | -- | 100% |
 
-##### Savoirs essentiels et critères d'évaluation 
-- Maquette fonctionnelle intégrant des médias visuels et sonores.
-- Critères :
-    - Démonstration des principes de programmation du produit multimédia.
+##### Instructions et critères d'évaluation 
 
-### Intégration des apprentissages
+- Si musique, montage doit suivre la musique et il doit avoir un contrôle du volume.
+- Narration ou texte à l'écran
+        ◦ Mimics - the game you play with your face, out now on iOS & Android! - Release Trailer - YouTube - https://www.youtube.com/watch?v=o3qyNg1Ok0M
+        ◦ Projection | McLarena par Daily tous les jours - YouTube - https://www.youtube.com/watch?v=G-pbbjaNbDk
+        ◦ Daydreamer, a kinetic musical bench by Daily tous les jours - YouTube - https://www.youtube.com/watch?v=z8UtxYvP_V8
+        ◦ Multimedia installations games at Changi Airport https://vimeo.com/393714779?fl=pl&fe=sh
+        ◦ Curiosity Cove | An Immersive Nature-Inspired Playscape Powered by Interactive Media on Vimeo - https://vimeo.com/1150182624?fl=pl&fe=vl
+
+#### Évaluation 3 : documentation partie 1
+
+| Identification | Forme | Individuel ou en équipe | Date de l'évaluation ou de la remise | % |
+| --- | --- | --- | --- | --- |
+| EVAL-1 | -- | -- | -- | 100% |
+
+##### Instructions et critères d'évaluation 
+
+Le site Web du projet doit contenir les sections suivantes :
+- Accueil
+	- Image qui simule le rendu final
+	- Description / Médium / Parcours interacteur / Type d'interactivité / Esthétique / Public (pas démographique)
+	- Bande annonce
+	- Originalité
+	- Équipe
+- Conception
+	- Univers
+	- Scénario + Esthétique
+	- Faisabilité programmatique
+- Technique
+	- Synoptique
+    - Équipements
+    - Plan d'implantation
+    - Budget
+    - Logiciels et technologies utilisées avec des liens (si Firebase, lien vers Firebase, si Ngrok, lien vers Ngrok, si utilisation de bibliothèques liens vers bibliothèques)
+- Cahier de bord (mis à jour à chaque lundi)
+    
+	
+#### Évaluation 4 : documentation vidéo finale
+
+| Identification | Forme | Individuel ou en équipe | Date de l'évaluation ou de la remise | % |
+| --- | --- | --- | --- | --- |
+| EVAL-1 | -- | -- | -- | 100% |
+
+##### Instructions et critères d'évaluation
+
+- Il doit avoir du son.
+	- On doit entendre ce qui se passe à l'image en synchro ou post-synchro.
+- Si musique, montage doit suivre la musique et il doit avoir un contrôle du volume.
+	- La musique ne peut pas être constante : placardé (qui joue tout le long) sur le montage.
+- Alterner entre musique, narration, sons de l'espace, sons des choses.
+- On veut entendre
+	- le monde dans l'espace
+	- les voix doivent être bien enregistrées
+- Montrer les éléments qui vivent dans l'univers, montrer les choses
+	- Entendre les sons lorsqu’ils sont mentionnés
+	- Montrer les éléments quand ils sont mentionnés
+- Nommer, montrer et expliquer
+
+Pour Évaluation 4.2 : documentation finale, les critères sont :
+    • Documentation et archivage du projet de qualité professionnelle.
+    • Démonstration claire de la boucle interactive.
+    • Qualité visuelle et sonore de la documentation.
+      
+La vidéo doit être déposée dans la section Documentation vidéo finale de votre site Web de projet.
+
+La durée de la vidéo doit être la plus courte possible TOUT en abordant tous les points nommés ci-bas!
+
+Voici ce qu’il ne faut pas faire :
+- La vidéo n’est pas une démonstration de comment le projet a été réalisé. C’est déjà documenté dans votre site Web.
+- La vidéo n’est pas  une explication des tâches individuelles. C’est déjà documenté dans votre site Web.
+- Ne pas mettre de bande sonore musicale tout le de la vidéo. On veut entre les interacteurs, le bruit des interfaces et le son de votre expérience! Pas de la musique qui ne fait pas partie de votre projet.
+
+Voici ce qu’il faut faire :
+- Présenter le nom du projet au début et faire référence à TIM et au collège
+- Présenter au début c’est quoi votre projet (quelle type d’installation interactive)
+- La vidéo doit montrer l’expérience complète de votre projet avec les interacteurs nécessaires. DU DÉBUT JUSQU’À LA FIN.
+- vous devez documenter l’esthétique visuelle et sonore de chaque élément.
+- aborder comment 
+- la vidéo doit démontrer les technologies particulières que votre projet a utilisé
+
+Vous expliquer PAS comment vous avez réalisé comme un "making of". Vous expliquez comment chaque partie fonctionne.
+ 
+Vous parlez du présent surtout et moins du passé.
+ 
+Vous nommez un élément, vous expliquez comment il fonctionne, vous montrez son interactivité et vous montrez son effet.
+ 
+Bref, vous expliquez l'état final de votre installation
+ 
+
+Quand vous expliquez les contrôles : 
+    • Montrez clairement ce qui se passe si l’océan n’est pas nettoyé et s’il est nettoyé, c’est-à-dire la progression de l’écologie.
+Lorsque vous expliquez les contrôles :
+    • Nommez chaque contrôle et indiquez ce qu’il fait. Par exemple, les mouvements gauche, droite, haut et bas déplacent le bras mécanique. Montrez la manipulation et aussi son effet immédiat à l’écran.
+    • Ensuite, faites la même chose pour la rotation : nommez-la, expliquez-la, montrez la manipulation et son effet.
+    • Enfin, expliquez le bouton.
+
+En tenant compte de ces informations, voici ce qui peut être couvert :
+
+Pythons-5
+- comment vous faites pour intégrer les téléphones des utilisateurs et comment vous faites pour faire voyager les données par le Web (parler du code QR, Ngrok, Caddie...)
+- comment est-ce que l’interacteur contôle son personnage
+- quel est le but du jeu
+- quelles sont les règles du jeu – de quoi à l’air la zone d’arrivée?
+- comment on fait pour perdre et qu’est-ce qui se passe visuellement et sonorrement
+- montrer comment les niveaux changent selon le nombre de joueurs
+- expliquer chaque power up, obstalcle et chaque ennemi et montrer son image et son son
+- montrer les sons d’échec, de victoire, de tir, etc
+
+Émersia
+- comment vous faites pour capter juste les yeux? 
+- quelle est la relation entre les yeux des interacteurs et des animaux
+- comment réagit la lumière dans votre installation
+- qu’est-ce qui arrive quand quelqu’un se place sur la pastille
+- démontrer tous les effets visuels et quand ils sont déclenchés
+- démontrer les effets sonores et quand ils sont déclenchés
+- est-ce qu’il y a une différence entre les deux côtés de l’installation
+- est-ce que l’installation fait quelque chose de particulier avec les yeux enregistrés (après ou pendant)
+
+o.i.g.n.o.n.
+- quel est le but du jeu
+- montrer ce que fait CHAQUE bouton ou glissière de l’interface dans son contexte d’utilisation
+- montrer tous les sons ponctuels 
+- montrer tous les assets qui ont été créés
+- montrer un exemple d’échec
+- montrer un exemple de réussite
+- pourquoi est-ce nécessaire d’être plusieurs
+
+Mammouths
+- quel est le but de l’interaction
+- montrer toutes les plantes indivioduelleemnt qui peuvent être créées et tous les easter eggs
+- montrer comment le LIDAR fonctionne bien
+- montrer comment l’interacteur peut changer les plantes
+- montrer tous les sons ponctuels (dans leur contexte)
+- montrer comment la main est captée (du LIDAR, au PI jusqu’à l’éxran)
+- montrer comment vous faites pour intégrer les images des visisteurs et à quel moment elles sont captées
+
+Les Chimistes
+- quel est le but du jeu?
+- montrer un exemple de réussite et d’échec
+- montrer ce que fait chaque station : montre ce que le geste de l’interacteur et l’effet à l’ecran
+- montrer tous les sons ponctuels (dans leur contexte)
+- montrer et expliquer ce que chaque personne doit faire quand sa station est régulière et lorsqu’elle est en mode solo
+
+Deux-Neurones
+- quel est le but du jeu?
+- montrer un exemple de réussite et d’échec
+- montrer clairement l’évolution de la polution
+- montre les gestes de l’interacteur et leur effet à l’ecran
+- montre chaque asset (boutilles, cannes, aninaux, algues)
+- montrer tous les sons et quand ils sont déclenchés
+
+#### Évaluation 5 : documentation partie 2
+
+| Identification | Forme | Individuel ou en équipe | Date de l'évaluation ou de la remise | % |
+| --- | --- | --- | --- | --- |
+| EVAL-1 | -- | -- | -- | 100% |
+
+##### Instructions et critères d'évaluation 
+
+Les sections suivantes doivent être rajoutées au site Web :
+- Accueil
+    - Date de présentation avec lien vers le site de l'exposition
+	- Documentation vidéo finale
+	- Contact
+- Conception (rien à rajouter)
+- Technique
+	- (Mise à jour) Synoptique
+    - (Mise à jour) Équipements
+    - (Mise à jour) Plan d'implantation
+    - (Mise à jour) Budget
+    - (Mise à jour) Logiciels et technologies utilisées avec des liens (si Firebase, lien vers Firebase, si Ngrok, lien vers Ngrok, si utilisation de bibliothèques liens vers bibliothèques)
+	- Lien vers les Git
+    - Procédure d'ouverture
+- Cahier de bord (mis à jour à chaque lundi)
+
+#### Intégration des apprentissages : exposition
 
 Activité(s) d’évaluation démontrant l’atteinte de l’objectif intégrateur du cours.
 
-#### Évaluation 4.1 : semaine de présentation
-
 | Identification | Forme | Individuel ou en équipe | Date de l'évaluation ou de la remise | % |
 | --- | --- | --- | --- | --- |
-| EVAL-4-1 | Semaine de présentation publique | Équipe | Du lundi au vendredi de la semaine 8 | 15% |
+| EVAL-1 | -- | -- | -- | 100% |
 
-##### Savoirs essentiels et critères d'évaluation 
-- Remplir la section [exposition](https://github.com/tim-montmorency/momo_modele-site-projet-etudiant_25-26/blob/main/exposition/README.md) du site Web
-    - Bien documenter la procédure d'ouverture. Chaque composante de l’installation est détaillée ci-dessous avec :
-        - une description,
-        - les étapes d'ouverture
-        - des liens utiles,
-         des photos de référence.  
-    - Chaque membre est responsable d'une ouverture de l'installation 
-- Critères :
-    - Projet artistique riche, inventif et abouti
-    - Démonstration des aptitudes à programmer un produit multimédia
-    - Démonstration d’aptitudes professionnelles pertinentes
-    - Maîtrise des habiletés et compétences visées par le cours.
+##### Instructions et critères d'évaluation 
 
-#### Évaluation 4.2 : documentation finale
-
-| Identification | Forme | Individuel ou en équipe | Date de l'évaluation ou de la remise | % |
-| --- | --- | --- | --- | --- |
-| EVAL-4-2 | Remise d'une vidéo en ligne | Équipe | Vendredi après-midi de la semaine 8 | 10% |
-
-##### Savoir essentiel et critères d'évaluation 
-- Critères :
-  - Documentation et archivage du projet de qualité professionnelle.
-  - Démonstration claire de la boucle interactive.
-  - Qualité visuelle et sonore de la documentation.
-
-#### Évaluation 4.3 : journal de bord
-
-| Identification | Forme | Individuel ou en équipe | Date de l'évaluation ou de la remise | % |
-| --- | --- | --- | --- | --- |
-| EVAL-4-3 | Section de site Web | Individuel | Vendredi après-midi de la semaine 8 | 15% |
-
-##### Savoir essentiel et critères d'évaluation 
-- Une entrée par jour sur 8 semaines (8 semaines à partir de la semaine 2).
-  - Un total d'au moins 40 entrées uniques!
-- Chaque jour :
-  - Pour le travail esthétique : documentation visuelle et/ou sonore du travail effectué
-  - Pour le code : lien vers les billets Git résolus
-- Critères :
-  - Démarche rigoureuse de validation de la qualité
-  - Démonstration d'autonomie.
-  - Exécution technique précise et complète.
-  - Évaluation réfléchie de la contribution individuelle au travail d’équipe.
+- Capacité à répondre aux modifications
+        ◦ Cacher les haut-parleurs
+        ◦ Cacher le cadre de projection (on veut pas de projection rectangulaire au mur)
+- Analyser le projet selon ses [qualités](https://t-o-f.info/aide/#/creation/interactivite/qualites/)
+- Musique n'est pas évaluée
 
 ## Médiagraphie
 
